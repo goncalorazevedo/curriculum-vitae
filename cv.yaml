@@ -17,8 +17,8 @@ cv:
     professional experience:
       - company: Fanduel @ blip.pt
         start_date: 2025-09
-        end_date: present 
-        position: Software Engineer 
+        end_date: present
+        position: Intern Software Engineer
     open source contributions:
       - name: Apache Airflow
         date: '[Airflow PR #39873](https://github.com/apache/airflow/pull/39873)'
@@ -33,7 +33,7 @@ cv:
           - 'Technologies: Flask, SQLite, Pydantic'
       - name: HS-Solar
         highlights:
-          - Developed a tool for Galp to gather, analyze, and rank potential photovoltaic installations, helping identify opportunities for new clients using multi-sensor data.
+          - Developed an ETL tool for Galp to gather, analyze, and rank potential photovoltaic installations, helping identify opportunities for new clients.
           - Trained a YOLOv8 model to detect photovoltaic installations.
           - 'Technologies: Python, YOLOv8, Google Cloud Platform'
     other experience:
@@ -43,7 +43,7 @@ cv:
         end_date: 2025-07 
         highlights:
           - Led the HS-API team in developing an internal management application.
-          - Led the HS-Solar project developing a tool for Galp.
+          - Led the HS-Solar project in partner with Galp.
       - company: Linux Install Party
         position: Volunteer
         date: 2022-10
@@ -58,13 +58,11 @@ cv:
           - Handled technical operations, including domain setup and hosting static pages to enhance the organization's online presence.
     technologies:
       - label: Languages
-        details: Java, Python, Go, Rust, Javascript, C/C++
+        details: Python, Go, Java, Rust, C/C++, Javascript
       - label: Tools
-        details: Arch Linux, Git, Docker
+        details: Arch Linux, NixOS, Git, Docker
       - label: Cloud
         details: AWS, GCP
-      - label: Frameworks
-        details: Spring, Flask, React
 
 design:
   theme: sb2nov 
