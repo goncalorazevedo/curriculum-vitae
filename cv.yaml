@@ -19,6 +19,11 @@ cv:
         start_date: 2025-09
         end_date: present
         position: Intern Software Engineer
+        highlights:
+          - Assumed lead responsibilities in technical initiatives. Highlight key actions are diagnosing a library memory leak and identifying and raising requirement gaps.
+          - Increased CI/CD reliability by eliminating test flakiness in service pipeline and documented and patched bugs found in internal testing framework.
+          - Managed on-call rotations autonomously in a high-scale environment.
+          - Developed an internal CLI for AWS in Python with tailored commands and smart multi-state and multi-profile suggestions for infra management.
     open source contributions:
       - name: Apache Airflow
         date: '[Airflow PR #39873](https://github.com/apache/airflow/pull/39873)'
@@ -49,13 +54,6 @@ cv:
         date: 2022-10
         highlights:
           - 'Volunteered in assisting students in their first installation of Linux.'
-      - company: Associação Crato+
-        position: Member
-        start_date: 2021-01
-        end_date: 2025-01
-        highlights:
-          - Organized and managed events to engage and dynamize the local community.
-          - Handled technical operations, including domain setup and hosting static pages to enhance the organization's online presence.
     technologies:
       - label: Languages
         details: Python, Go, Java, Rust, C/C++, Javascript
@@ -65,7 +63,7 @@ cv:
         details: AWS, GCP
 
 design:
-  theme: sb2nov 
+  theme: sb2nov
   font: Latin Modern Serif
   font_size: 10pt
   page_size: letterpaper
