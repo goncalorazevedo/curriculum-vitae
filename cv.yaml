@@ -18,10 +18,10 @@ cv:
       - company: Fanduel @ blip.pt
         start_date: 2025-09
         end_date: present
-        position: Intern Software Engineer
+        position: Software Engineer
         highlights:
-          - Assumed lead responsibilities in technical initiatives. Highlight key actions are diagnosing a library memory leak and identifying and raising requirement gaps.
-          - Increased CI/CD reliability by eliminating test flakiness in service pipeline and documented and patched bugs found in internal testing framework.
+          - Assumed lead responsibilities in technical initiatives.
+          - Increased CI/CD reliability by eliminating test flakiness in service pipeline and documented and patched bugs found in internal testing framework and libraries.
           - Managed on-call rotations autonomously in a high-scale environment.
           - Developed an internal CLI for AWS in Python with tailored commands and smart multi-state and multi-profile suggestions for infra management.
     open source contributions:
