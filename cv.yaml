@@ -38,7 +38,7 @@ cv:
           - 'Technologies: Flask, SQLite, Pydantic'
       - name: HS-Solar
         highlights:
-          - Developed an ETL tool for Galp to gather, analyze, and rank potential photovoltaic installations, helping identify opportunities for new clients.
+          - Developed an ETL tool for Galp to gather, analyze, and rank potential photovoltaic installations.
           - Trained a YOLOv8 model to detect photovoltaic installations.
           - 'Technologies: Python, YOLOv8, Google Cloud Platform'
     other experience:
@@ -55,8 +55,10 @@ cv:
         highlights:
           - 'Volunteered in assisting students in their first installation of Linux.'
     technologies:
+      - label: AI
+        details: Claude Code, Cursor Agent, GitHub Copilot
       - label: Languages
-        details: Python, Go, Java, Rust, C/C++, Javascript
+        details: Python, Go, Java, C/C++, Javascript
       - label: Tools
         details: Arch Linux, NixOS, Git, Docker
       - label: Cloud
