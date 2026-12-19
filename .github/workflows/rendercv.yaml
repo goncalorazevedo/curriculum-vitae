@@ -7,7 +7,10 @@ on:
   workflow_call: # to make the workflow triggerable from other workflows (release.yaml)
 
 permissions:
-  contents: write
+  contents: read
+
+env:
+  CLOUDFLARE_PROJECT_NAME: curriculum-vitae
 
 jobs:
   rendercv:
@@ -34,16 +37,14 @@ jobs:
         with:
           name: RenderCV Output
           path: rendercv_output
-      - name: Push the changes
+      - name: Prepare site
         run: |
-          git config --global user.name "${{ github.actor }}"
-          git config --global user.email "${{ github.actor }}@users.noreply.github.com"
-          git checkout --orphan deploy
-          # Remove everything except the CV files and _redirects
-          rm -rf rendercv_output .github .venv 2>/dev/null || true
-          find . -maxdepth 1 -type f ! -name "cv.pdf" ! -name "cv.html" ! -name "cv.jpg" ! -name "_redirects" -delete
-          # Clear git index and only add the files we want
-          git reset
-          git add cv.pdf cv.html cv.jpg _redirects
-          git commit -m "update rendered cv"
-          git push --force origin deploy
+          mkdir -p site
+          cp cv.pdf cv.html cv.jpg cv.yaml _redirects site/
+          cp cv.html site/index.html
+      - name: Deploy to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy site --project-name=${{ env.CLOUDFLARE_PROJECT_NAME }} --branch=master
